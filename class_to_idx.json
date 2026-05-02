@@ -1,0 +1,18 @@
+{
+  "Aggressive_Behavior": 0,
+  "Avoid_Eye_Contact": 1,
+  "Covering_Ears": 2,
+  "Finger_Bitting": 3,
+  "Finger_Flicking": 4,
+  "Hand_Clapping": 5,
+  "Hand_Flapping": 6,
+  "Head_Banging": 7,
+  "Holding_Item": 8,
+  "Jumping": 9,
+  "SIB_Bitting": 10,
+  "Shaking_Legs": 11,
+  "Toe_Walking": 12,
+  "Tpot_Stimming": 13,
+  "Twirling": 14,
+  "Weird_Expression": 15
+}

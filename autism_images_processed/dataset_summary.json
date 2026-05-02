@@ -1,0 +1,89 @@
+{
+  "source_root": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism images",
+  "output_root": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism_images_processed",
+  "format": "both",
+  "splits": {
+    "train": {
+      "split": "train",
+      "image_dir": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism images\\train",
+      "annotation_csv": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism images\\train\\_annotations.csv",
+      "rows": 4096,
+      "images": 4051,
+      "classes": {
+        "Aggressive_Behavior": 0,
+        "Avoid_Eye_Contact": 1,
+        "Covering_Ears": 2,
+        "Finger_Bitting": 3,
+        "Finger_Flicking": 4,
+        "Hand_Clapping": 5,
+        "Hand_Flapping": 6,
+        "Head_Banging": 7,
+        "Holding_Item": 8,
+        "Jumping": 9,
+        "SIB_Bitting": 10,
+        "Shaking_Legs": 11,
+        "Toe_Walking": 12,
+        "Tpot_Stimming": 13,
+        "Twirling": 14,
+        "Weird_Expression": 15
+      },
+      "normalized_csv": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism_images_processed\\train_annotations_normalized.csv",
+      "yolo_labels_dir": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism_images_processed\\labels\\train"
+    },
+    "valid": {
+      "split": "valid",
+      "image_dir": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism images\\valid",
+      "annotation_csv": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism images\\valid\\_annotations.csv",
+      "rows": 1192,
+      "images": 1174,
+      "classes": {
+        "Aggressive_Behavior": 0,
+        "Avoid_Eye_Contact": 1,
+        "Covering_Ears": 2,
+        "Finger_Bitting": 3,
+        "Finger_Flicking": 4,
+        "Hand_Clapping": 5,
+        "Hand_Flapping": 6,
+        "Head_Banging": 7,
+        "Holding_Item": 8,
+        "Jumping": 9,
+        "SIB_Bitting": 10,
+        "Shaking_Legs": 11,
+        "Toe_Walking": 12,
+        "Tpot_Stimming": 13,
+        "Twirling": 14,
+        "Weird_Expression": 15
+      },
+      "normalized_csv": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism_images_processed\\valid_annotations_normalized.csv",
+      "yolo_labels_dir": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism_images_processed\\labels\\valid"
+    },
+    "test": {
+      "split": "test",
+      "image_dir": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism images\\test",
+      "annotation_csv": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism images\\test\\_annotations.csv",
+      "rows": 658,
+      "images": 645,
+      "classes": {
+        "Aggressive_Behavior": 0,
+        "Avoid_Eye_Contact": 1,
+        "Covering_Ears": 2,
+        "Finger_Bitting": 3,
+        "Finger_Flicking": 4,
+        "Hand_Clapping": 5,
+        "Hand_Flapping": 6,
+        "Head_Banging": 7,
+        "Holding_Item": 8,
+        "Jumping": 9,
+        "SIB_Bitting": 10,
+        "Shaking_Legs": 11,
+        "Toe_Walking": 12,
+        "Tpot_Stimming": 13,
+        "Twirling": 14,
+        "Weird_Expression": 15
+      },
+      "normalized_csv": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism_images_processed\\test_annotations_normalized.csv",
+      "yolo_labels_dir": "C:\\Users\\Pragathi H R\\Desktop\\Major Project\\NeuroTwin\\autism_images_processed\\labels\\test"
+    }
+  },
+  "validation_issues": {}
+}

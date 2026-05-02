@@ -1,0 +1,16 @@
+Complete Startup Guide
+First Time Setup: Train Model + Run Backend
+Step 1: Activate Environment & Train Model
+
+cd "C:\Users\Pragathi H R\Desktop\Major Project\NeuroTwin"
+.venv\Scripts\activate
+python model.py
+
+Step 2: Start Backend (Open New Terminal)
+cd "C:\Users\Pragathi H R\Desktop\Major Project\NeuroTwin"
+.venv\Scripts\activate
+python backend/app.py
+
+Step 3: Start Frontend (Open Another New Terminal)
+cd "C:\Users\Pragathi H R\Desktop\Major Project\NeuroTwin\frontend"
+npm start
